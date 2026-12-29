@@ -1,0 +1,31 @@
+---
+layout: page
+---
+{{ content }}
+
+<form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="{{ site.form_key }}">
+  <input type="hidden" name="subject" value="New message from sourgrapes.ca">
+  <input type="hidden" name="redirect" value="https://sourgrapes.ca/thanks/">
+
+  <!-- Hidden from people. Bots that tick it are blocked. -->
+  <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+  <label for="name">Name</label>
+  <input id="name" type="text" name="name" autocomplete="name" required>
+
+  <label for="email">Email</label>
+  <input id="email" type="email" name="email" autocomplete="email" required>
+
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="7" required></textarea>
+
+  <p class="note">Please do not use this form for emergencies or to send personal health information. In an emergency, call 9-1-1.</p>
+
+  <button class="button" type="submit">Send message</button>
+</form>
+
+<script>
+  // Return visitors to the thank-you page on whichever address they are using.
+  document.querySelector('.contact-form [name="redirect"]').value = location.origin + '/thanks/';
+</script>

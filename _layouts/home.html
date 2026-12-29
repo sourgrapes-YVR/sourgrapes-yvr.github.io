@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<div class="home">
+  <!-- PHOTO: the file name is set in _config.yml. -->
+  <div class="photo">
+    <span aria-hidden="true">DB</span>
+    <img src="/{{ site.photo }}" alt="Portrait of {{ site.title }}" onerror="this.remove()">
+  </div>
+  <div>
+    <h1>{{ site.title }}</h1>
+    <p class="role">{{ site.description }}</p>
+    {{ content }}
+    <a class="button" href="{{ site.linkedin }}">Connect on LinkedIn</a>
+  </div>
+</div>

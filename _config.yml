@@ -1,4 +1,14 @@
-theme: jekyll-theme-minimal
 title: David Brown
 description: Paramedic and Health System Operations Leader
 linkedin: https://www.linkedin.com/in/david-brown-9b2028232
+photo: david-brown.jpg
+
+# Web3Forms key for the contact form. This key is meant to be public.
+form_key: edb2e3ee-afe2-4ca4-97fe-1784ea78a516
+
+# Links in the drop-down menu, in order.
+nav:
+  - title: Home
+    url: /
+  - title: Contact
+    url: /contact/
