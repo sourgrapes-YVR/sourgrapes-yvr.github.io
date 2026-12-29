@@ -10,5 +10,7 @@ form_key: edb2e3ee-afe2-4ca4-97fe-1784ea78a516
 nav:
   - title: Home
     url: /
+  - title: CV
+    url: /cv/
   - title: Contact
     url: /contact/
